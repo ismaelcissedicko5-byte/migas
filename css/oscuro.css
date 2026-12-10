@@ -1,0 +1,25 @@
+/* Modo oscuro: son las mismas clases, solo cambian los colores */
+:root.theme-dark {
+  color-scheme: dark;
+
+  --primary: #c8401f;
+  --primary-oscuro: #a43217;
+  --fondo: #18201b;
+  --fondo-suave: #212c25;
+  --tarjeta: #212c25;
+  --texto: #eaf1e6;
+  --texto-suave: #b3c2b7;
+  --enlace: #ff9a7c;
+  --enlace-visitado: #e0a8c8;
+  --borde: #3a4a40;
+  --borde-campo: #8b9c91;
+  --franja: #e0bb4c;
+  --franja-texto: #18201b;
+  --pie: #101713;
+  --pie-texto: #eaf1e6;
+}
+
+.theme-dark a:hover { color: #ffc0ad; }
+.theme-dark a.btn:hover { color: #ffffff; }
+.theme-dark a.btn-borde:hover { color: var(--fondo); }
+.theme-dark .locales { background-color: var(--fondo); }
